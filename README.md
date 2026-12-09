@@ -7,5 +7,5 @@ ai · unix · inference
 
 $ cat experience.txt
 swe intern @ shopify       fall '26 · buyer risk — building tools to identify fraud risk
-swe intern @ borderpass    winter '26
+swe intern @ borderpass    winter '26 · reinventing immigration law (with ai)
 ```
